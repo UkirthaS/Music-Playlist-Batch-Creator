@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Music App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎵 Playlist Creator</h1>
+  <button onclick="toggleTheme()">🌙</button>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Create Playlist</h2>
+    <input id="playlistName" placeholder="Playlist name">
+    <button onclick="createPlaylist()">Create</button>
+  </div>
+
+  <div class="card">
+    <h2>Add Song</h2>
+    <input id="songName" placeholder="Song name">
+    <input id="songUrl" placeholder="Audio URL">
+    <button onclick="addSong()">Add</button>
+  </div>
+
+</div>
+
+<div class="display">
+  <h2>Your Playlists</h2>
+  <ul id="playlistList"></ul>
+</div>
+
+<!-- 🎧 Music Player -->
+<div class="player">
+  <audio id="audioPlayer" controls></audio>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #121212;
+  color: white;
+  transition: 0.3s;
+}
+
+.light {
+  background: #f4f4f4;
+  color: black;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #1db954;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #282828;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+}
+
+input {
+  width: 100%;
+  margin: 10px 0;
+  padding: 8px;
+}
+
+button {
+  background: #1db954;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.display {
+  padding: 20px;
+}
+
+li {
+  background: #333;
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: #000;
+  padding: 10px;
+}
+/* 🌈 Background */
+.login-body {
+  height: 100vh;
+  margin: 0;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff7eb3, #65d6ce, #6c5ce7);
+  background-size: 400% 400%;
+  animation: gradientMove 8s infinite;
+}
+
+/* ✨ Animated gradient */
+@keyframes gradientMove {
+  0% { background-position: 0% }
+  50% { background-position: 100% }
+  100% { background-position: 0% }
+}
+
+/* 🎯 Center container */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 💎 Glass effect card */
+.login-card {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 40px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 0 30px rgba(0,0,0,0.3);
+  text-align: center;
+  width: 300px;
+}
+
+/* ✏️ Inputs */
+.login-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* 🎯 Button */
+.login-card button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #ff4f8b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #ff2e6f;
+  transform: scale(1.05);
+}
